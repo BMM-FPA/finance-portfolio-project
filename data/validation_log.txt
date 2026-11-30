@@ -1,0 +1,15 @@
+Validation passed: data/synthetic_transactions.csv
+Rows: 1000 | Unique IDs: 1000
+Checks passed:
+- exactly 1000 data rows
+- exactly 1000 unique transaction IDs
+- all transaction dates are valid ISO dates
+- all dates fall between 2025-01-01 and 2025-12-31
+- transactions are present in every month
+- no blank required fields
+- all amounts are positive and rounded to two decimal places
+- transaction_type contains only Income or Expense
+- categories are limited to the approved list
+- Salary and Freelance are Income, and all other approved categories are Expense
+- descriptions use only generic approved text with no personal or sensitive information
+- every month contains exactly one Salary and one Housing transaction
